@@ -1,0 +1,24 @@
+* body {
+    background-color: white;
+}
+
+.bi:hover {
+    color: rgba(12, 177, 141, 0.918);
+    
+}
+.nav-link:hover{
+    color: rgb(9, 165, 152);
+
+}
+#About:hover{
+    background-color: rgb(9, 189, 174);
+    color: white;
+    width: 100px;
+    height: 50px;
+    border-radius: 30px;
+    transition: 1s ease;
+}
+#navbarDropdown:hover{
+    background-color: rgb(15, 151, 151);
+    border-radius: 30px;
+}
